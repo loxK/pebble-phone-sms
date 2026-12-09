@@ -26,8 +26,7 @@
       "android": {
         "url": "https://github.com/loxK/pebble-phone-sms-android/releases/latest",
         "apps": [
-          { "package": "io.github.loxk.pebblephone" },
-          { "package": "io.github.loxk.pebblephone.debug" }
+          { "package": "io.github.loxk.pebblephone" }
         ]
       }
     },

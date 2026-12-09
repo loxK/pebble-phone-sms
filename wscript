@@ -24,6 +24,17 @@ def build(ctx):
             env = ctx.all_envs[platform]
             env.RESOURCES_JSON = env.RESOURCES_JSON + [
                 {'type': 'raw', 'name': 'DEMO_PORTRAITS', 'file': 'demo/portraits.bin'}]
+    # A debug build of the companion installs under its own package name, next
+    # to the released one. With this set, the watchapp also names that package
+    # as a companion, which package.json and so the published app leave out.
+    if os.environ.get('PEBBLE_PHONE_DEBUG_COMPANION'):
+        for env in [ctx.env] + [ctx.all_envs[p] for p in ctx.env.TARGET_PLATFORMS]:
+            info = dict(env.PROJECT_INFO)
+            android = dict(info['companionApp']['android'])
+            android['apps'] = [dict(app) for app in android['apps']] + [
+                {'package': app['package'] + '.debug'} for app in android['apps']]
+            info['companionApp'] = dict(info['companionApp'], android=android)
+            env.PROJECT_INFO = info
     ctx.load('pebble_sdk')
 
     binaries = []
