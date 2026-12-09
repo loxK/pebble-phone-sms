@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 (2026-12-09)
+
+- The watchapp follows the permission system of the Pebble app 2.0 and declares none. After the update the Pebble app asks once to let Phone & SMS talk to Pebble Phone Connect; the watch shows nothing from the phone until that is allowed.
+- Debug builds of the companion are no longer named in the published watchapp.
+
 ## 1.0.1 (2026-10-27)
 
 - Works with Pebble Phone Connect under its final app ID, `io.github.loxk.pebblephone`. A copy of the companion installed before this release must be uninstalled and replaced with the current one.
