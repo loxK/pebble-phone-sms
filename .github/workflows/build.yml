@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 env:
-  PEBBLE_SDK: "4.33.1"
+  PEBBLE_SDK: "4.44"
 
 jobs:
   watchapp:
@@ -24,6 +24,9 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+
+      # pebble-tool prepares the SDK's virtual environment with uv.
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
 
       - name: Install the Pebble tool
         run: pip install --upgrade pebble-tool
