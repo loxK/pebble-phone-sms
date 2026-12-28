@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 (2026-12-28)
 
-- A call placed from the watch tells Pebble Phone Connect whether the watch is in Quiet Time, so that its new speaker setting leaves the phone silent then.
+- A call placed from the watch tells Pebble Phone Connect whether the watch is in Quiet Time, so that the speaker setting of Pebble Phone Connect 1.1.0 leaves the phone silent then.
 
 ## 1.0.2 (2026-12-09)
 
