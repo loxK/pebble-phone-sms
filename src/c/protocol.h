@@ -67,6 +67,9 @@ enum {
 #define CALL_FLAG_ROUTE(flags) (((flags) >> 4) & 0x0f)
 #define CALL_FLAG_HANGUP_ONLY (1 << 8)
 
+// Flag of the DIAL request: the watch is in Quiet Time.
+#define DIAL_QUIET_TIME (1 << 0)
+
 // Flags of the DIAL reply.
 #define DIAL_FOLLOWED (1 << 0)
 

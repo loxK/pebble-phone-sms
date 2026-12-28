@@ -619,8 +619,12 @@ void call_dial(const char *name, const char *number) {
   strncpy(s_call.number, number, sizeof(s_call.number) - 1);
   s_call.state = CALL_DIALING;
   s_dial++;
-  if (!comm_send(&(CommRequest){ .cmd = CMD_DIAL, .address = number }, dial_reply,
-                 (void *)(uintptr_t)s_dial)) {
+  CommRequest request = {
+    .cmd = CMD_DIAL,
+    .address = number,
+    .flags = quiet_time_is_active() ? DIAL_QUIET_TIME : 0,
+  };
+  if (!comm_send(&request, dial_reply, (void *)(uintptr_t)s_dial)) {
     s_call.state = CALL_ENDED;
     s_call.error = tr(S_FAILED);
   }

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- A call placed from the watch tells Pebble Phone Connect whether the watch is in Quiet Time, so that its new speaker setting leaves the phone silent then.
+
 ## 1.0.2 (2026-12-09)
 
 - The watchapp follows the permission system of the Pebble app 2.0 and declares none. After the update the Pebble app asks once to let Phone & SMS talk to Pebble Phone Connect; the watch shows nothing from the phone until that is allowed.
