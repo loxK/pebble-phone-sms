@@ -2,7 +2,8 @@
 
 ## 1.1.0 (2026-12-28)
 
-- A call placed from the watch tells Pebble Phone Connect whether the watch is in Quiet Time, so that the speaker setting of Pebble Phone Connect 1.1.0 leaves the phone silent then.
+- Calls placed from the watch can start on the phone speaker. The option is off by default: turn on "Start calls on speaker" in the settings of [Pebble Phone Connect 1.1.0](https://github.com/loxK/pebble-phone-sms-android/releases/latest).
+- The call stays off the speaker when a headset is connected or while the watch is in Quiet Time.
 
 ## 1.0.2 (2026-12-09)
 
